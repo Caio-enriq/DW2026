@@ -2,6 +2,8 @@
   <div>
     <div class="d-flex justify-content-between align-items-center mb-4">
       <h1 class="h3 mb-0">Personalize seu pedido</h1>
+      <router-link to="/menu" class="btn btn-outline-secondary btn-sm"
+      >Voltar</router-link>
     </div>
     <pedido-component :burguer="hamburguerSelecionado" />
   </div>
@@ -20,12 +22,34 @@ export default {
       hamburguerSelecionado: null,
     };
   },
-  mounted() {
-    const query = this.$route.query;
-    if (query.burguer) {
-      const decodeJson = decodeURIComponent(query.burguer);
-      this.hamburguerSelecionado = JSON.parse(decodeJson);
-    }
+  watch: {
+    "$route.query.burguer": {
+      immediate: true,
+      handler(valor) {
+        try {
+          if (typeof valor !== "string") throw new Error("Produto ausente.");
+
+          const burguer = JSON.parse(decodeURIComponent(valor));
+          if (
+            !burguer ||
+            typeof burguer !== "object" ||
+            Array.isArray(burguer) ||
+            !Number.isInteger(burguer.id) ||
+            typeof burguer.nome !== "string" ||
+            !burguer.nome.trim() ||
+            !Number.isFinite(burguer.valor) ||
+            burguer.valor < 0
+          ) {
+            throw new Error("Produto inválido.");
+          }
+
+          this.hamburguerSelecionado = burguer;
+        } catch {
+          this.hamburguerSelecionado = null;
+          this.$router.replace("/");
+        }
+      },
+    },
   },
 };
 </script>

@@ -6,7 +6,8 @@ import ConfiguracaoPedidoView from "@/views/ConfiguracaoPedidoView.vue";
 const routes = [
   {
     path: "/",
-    name: "menuview",
+    alias: "/menu",
+    name: "/",
     component: MenuView,
   },
   {

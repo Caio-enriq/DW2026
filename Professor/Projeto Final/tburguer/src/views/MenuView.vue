@@ -1,6 +1,7 @@
 <template>
   <div>
     <h1 class="h3 mb-4">Cardápio</h1>
+    <p v-if="erroConsulta" class="text-danger" role="alert">{{ erroConsulta }}</p>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
       <div v-for="burguer in listaMenu" :key="burguer.id" class="col">
         <div class="card h-100">
@@ -31,18 +32,34 @@
 </template>
 
 <script>
+import { API_BASE_URL } from "@/config/api";
+
 export default {
   name: "MenuView",
   data() {
     return {
       listaMenu: [],
+      erroConsulta: "",
     };
   },
   methods: {
     async consultarMenu() {
-      const response = await fetch("http://localhost:3000/menu");
-      const jsonObj = await response.json();
-      this.listaMenu = jsonObj.burgues;
+      this.erroConsulta = "";
+
+      try {
+        const response = await fetch(`${API_BASE_URL}/menu`);
+        if (!response.ok) throw new Error("Falha ao consultar o cardápio.");
+
+        const jsonObj = await response.json();
+        if (!jsonObj || !Array.isArray(jsonObj.burgues)) {
+          throw new Error("Cardápio inválido.");
+        }
+
+        this.listaMenu = jsonObj.burgues;
+      } catch {
+        this.erroConsulta =
+          "Não foi possível carregar o cardápio. Verifique se a API está funcionando.";
+      }
     },
     selecionar(burguerSelecionado) {
       this.$router.push({

@@ -98,7 +98,7 @@
         "valor": 35,
         "eh_novidade": true
       },
-      "statusId": 5,
+      "statusId": 3,
       "id": 6
     },
     {
@@ -135,7 +135,7 @@
         "valor": 15,
         "eh_novidade": true
       },
-      "statusId": 5,
+      "statusId": 1,
       "id": 7
     }
   ],
@@ -155,6 +155,46 @@
         "descricao": "",
         "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431513651d7d99094b6_75_75.jpeg",
         "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Cheddar extra",
+        "descricao": "Porção adicional de queijo cheddar para o hambúrguer.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 4,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Bacon crocante",
+        "descricao": "Porção adicional de bacon em tiras.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 5,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Cebola caramelizada",
+        "descricao": "Porção de cebola caramelizada para complementar o hambúrguer.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 3,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Anéis de cebola",
+        "descricao": "Porção de anéis de cebola empanados e crocantes.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 12,
+        "eh_novidade": true
+      },
+      {
+        "id": 7,
+        "nome": "Molho de alho e ervas",
+        "descricao": "Porção individual de molho de alho e ervas à parte.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 2,
         "eh_novidade": false
       }
     ],
@@ -190,6 +230,38 @@
         "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
         "valor": 7,
         "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Água mineral sem gás 500 ml",
+        "descricao": "Garrafa de Água mineral sem gás.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 4,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Guaraná Lata 350 ml",
+        "descricao": "Refrigerante de guaraná em lata.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 7,
+        "nome": "Suco de laranja 300 ml",
+        "descricao": "Suco de laranja servido em copo de 300 ml.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 9,
+        "eh_novidade": true
+      },
+      {
+        "id": 8,
+        "nome": "Limonada 300 ml",
+        "descricao": "Limonada preparada com limão, Água e açúcar.",
+        "foto": "/img/logo_tburguer.png",
+        "valor": 8,
+        "eh_novidade": true
       }
     ]
   },
@@ -260,6 +332,38 @@
         "descricao": "Delicioso hambúrguer no pão de brioche selado na brasa, com manteiga de leite, maionese especial com toque de alho e ervas, suculento blend de 120 gramas, triplo queijo cheddar derretido na brasa.",
         "valor": 15,
         "eh_novidade": true
+      },
+      {
+        "id": 8,
+        "nome": "Bacon BBQ",
+        "descricao": "Pão de brioche, hambúrguer bovino de 160 gramas, cheddar, bacon crocante, cebola caramelizada e molho barbecue.",
+        "foto": "/img/banner.jpeg",
+        "valor": 34,
+        "eh_novidade": true
+      },
+      {
+        "id": 9,
+        "nome": "Frango Crocante",
+        "descricao": "Pão de brioche, filé de frango empanado, queijo mussarela, alface, tomate e maionese de ervas.",
+        "foto": "/img/banner.jpeg",
+        "valor": 27,
+        "eh_novidade": true
+      },
+      {
+        "id": 10,
+        "nome": "Vegano da Horta",
+        "descricao": "Pão sem ingredientes de origem animal, hambúrguer de grão-de-bico, rúcula, tomate, cebola roxa e maionese vegetal.",
+        "foto": "/img/banner.jpeg",
+        "valor": 29,
+        "eh_novidade": true
+      },
+      {
+        "id": 11,
+        "nome": "Fogo na Brasa",
+        "descricao": "Pão de brioche, hambúrguer bovino de 160 gramas, queijo prato, jalapeño, cebola roxa e molho de pimenta defumada.",
+        "foto": "/img/banner.jpeg",
+        "valor": 33,
+        "eh_novidade": false
       }
     ]
   }
