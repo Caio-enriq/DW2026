@@ -1,0 +1,19 @@
+{
+  "name": "tpizza-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST da T-Pizza (substitui o json-server)",
+  "main": "src/app.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
